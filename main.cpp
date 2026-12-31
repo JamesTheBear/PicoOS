@@ -2,13 +2,20 @@
 #include <cstdio>
 #include <filesystem>
 #include "lua.hpp"
+#include "ledit.h"
 using namespace std;
 void setupDisk() {
     filesystem::create_directories("disk/system");
     filesystem::create_directories("disk/apps");
     filesystem::create_directories("disk/files");
+    if (!filesystem::exists("disk/system/edit.lua")) {
+        FILE* file = fopen("disk/system/edit.lua", "w");
+        if (file != nullptr) {
+            fputs(leditCode, file);
+            fclose(file);
+        }
+    }
 }
-
 void showHelp() {
     printf("\nPicoOS is a lightweight operating system designed for the Pico platform. Its purpose is to bring an 80s spin to modern hardware and to mimic the limitations of the time. "
            "The focus here is being optimized.\n"
