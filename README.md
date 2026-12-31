@@ -37,12 +37,13 @@ PicoOS/
 
 ## Roadmap
 
-0.1: Runs on macOS and Windows
-0.2: Prompt and Lua running on the Pico 2
-0.3: Saves files on the Pico 2
-0.4: Its own screen and keyboard
-1.0: Works on its own, without a computer
-1.1: Add a GUI for LEdit
+1. 0.1: Runs on macOS and Windows
+2. 0.2: Prompt and Lua running on the Pico 2
+3. 0.3: Saves files on the Pico 2
+4. 0.4: Its own screen and keyboard
+5. 1.0: Works on its own, without a computer
+6. 1.1: Add a GUI for LEdit
+7. 1.2: Add a GUI for PicoOS
 
 ## Credits
 
