@@ -4,6 +4,8 @@ PicoOS is a lightweight operating system designed for the Pico 2. It brings an 8
 
 This is a personal learning project and my first public repository so I hope people enjoy.
 
+I designed and built PicoOS as a way to learn C++ and use some existing Lua knowledge. I used an AI (Claude) as a troubleshooting guide. It checked my code and helped with some of the trickier parts. The design decisions are mine, and I wrote almost all of the code myself.
+
 NOTICE: V0.1 is not ready for the Pico yet, as it still needs flash storage support. You can run this on Windows and MacOS.
 
 ## Features
