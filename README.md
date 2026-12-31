@@ -17,9 +17,7 @@ NOTICE: V0.1 is not ready for the Pico yet, as it still needs flash storage supp
 1. Download [Lua 5.5.1](https://www.lua.org/ftp/), extract it into the main PicoOS folder and rename it to `lua`.
 2. Open the folder in CLion, or any IDE that supports CMake.
 3. Set the working directory to the main `PicoOS` folder.
-4. Run main.cpp once to create the needed folders.
-5. Copy edit.lua into the system folder.
-6. Build and run, then type `help`.
+4. Build and run, then type `help`.
 
 ## Folder structure
 
