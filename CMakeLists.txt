@@ -5,5 +5,6 @@ file(GLOB LUA_FILES lua/src/*.c)
 list(FILTER LUA_FILES EXCLUDE REGEX "/luac?\\.c$")
 add_library(lua STATIC ${LUA_FILES})
 target_include_directories(lua PUBLIC lua/src)
-add_executable(PicoOS main.cpp)
+add_executable(PicoOS main.cpp
+        ledit.h)
 target_link_libraries(PicoOS lua)
