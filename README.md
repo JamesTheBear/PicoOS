@@ -27,7 +27,7 @@ PicoOS relies on a fixed file structure:
 ```
 PicoOS/
 ├── main.cpp
-├── ledit.h       Ledit source code
+├── ledit.h       LEdit source code
 ├── CMakeLists.txt
 ├── lua/          Lua source code
 └── disk/
