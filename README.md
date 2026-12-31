@@ -11,6 +11,7 @@ NOTICE: V0.1 is not ready for the Pico yet, as it still needs flash storage supp
 - Command line with file navigation
 - Lua prompt: anything that isn't a PicoOS command runs as Lua
 - LEdit V0.1, a line-based editor for text files and Lua scripts
+- Sets up its own folders and editor on first run.
 
 ## Building
 
@@ -26,6 +27,7 @@ PicoOS relies on a fixed file structure:
 ```
 PicoOS/
 ├── main.cpp
+├── ledit.h       Ledit source
 ├── CMakeLists.txt
 ├── lua/          Lua source code
 └── disk/
