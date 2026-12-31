@@ -4,7 +4,7 @@ PicoOS is a lightweight operating system designed for the Pico 2. It brings an 8
 
 This is a personal learning project and my first public repository so I hope people enjoy.
 
-NOTICE: V0.1 is not ready for the Pico yet, as it still needs flash storage support.
+NOTICE: V0.1 is not ready for the Pico yet, as it still needs flash storage support. You can run this on Windows and MacOS.
 
 ## Features
 
