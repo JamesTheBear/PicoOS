@@ -3,6 +3,12 @@
 #include <filesystem>
 #include "lua.hpp"
 using namespace std;
+void setupDisk() {
+    filesystem::create_directories("disk/system");
+    filesystem::create_directories("disk/apps");
+    filesystem::create_directories("disk/files");
+}
+
 void showHelp() {
     printf("\nPicoOS is a lightweight operating system designed for the Pico platform. Its purpose is to bring an 80s spin to modern hardware and to mimic the limitations of the time. "
            "The focus here is being optimized.\n"
@@ -71,6 +77,7 @@ string readCommand() {
 int main() {
     lua_State* L = luaL_newstate();
     luaL_openlibs(L);
+    setupDisk();
     string currentFolder = "disk";
     printf("PicoOS V0.1\nType help for info.\n");
     while (true) {
