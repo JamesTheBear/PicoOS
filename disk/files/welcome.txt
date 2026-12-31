@@ -1,0 +1,4 @@
+Hello world. This is the first document being written in the LEdit V0.1 text editor.
+I hope that you will come to enjoy this as we continue in developing the PicoOS system
+also V0.1 and other apps to come.
+The goal of this is to create a custom, lightweight 80's style system that runs on modern hardware.
