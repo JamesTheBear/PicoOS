@@ -1,3 +1,5 @@
+//I'm going to do the comments for this on the edit.lua copy to check there if you want to read them.
+
 const char* leditCode = R"LEDIT(local lines = {}
 local changed = false
 print(">>>>>>> LEdit V0.1 <<<<<<<")
