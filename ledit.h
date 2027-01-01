@@ -1,4 +1,3 @@
-//I'm going to do the comments for this on the edit.lua copy to check there if you want to read them.
 const char* leditCode = R"LEDIT(-- Here it creates an empty array which is how we will store all of the text in the document.
 local lines = {}
 -- Next, it creates a variable called changed - this is to track whether there are unsaved changes to avoid losing work.
