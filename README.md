@@ -26,7 +26,7 @@ V0.1 is not ready for the Pico yet, as it still needs flash storage support. You
 3. Set the working directory to the main `PicoOS` folder.
 4. Copy main.cpp, CMakeLists.txt and pico_sdk_import.cmake to the main `PicoOS` folder.
 5. Compile and move the PicoOS.uf2 file to the Pico.
-6. Use the serial Monitor for USB modem in VSCode to use the OS.
+6. Use the serial Monitor for USB modem in VSCode to use the OS. Set the line ending to CR in the monitor otherwise it won't update. You can also press the > button for immersion.
 
 # V0.1
 1. Download [Lua 5.5.1](https://www.lua.org/ftp/), extract it into the main PicoOS folder and rename it to `lua`.
