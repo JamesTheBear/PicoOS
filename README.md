@@ -20,7 +20,7 @@ V0.1 is not ready for the Pico yet, as it still needs flash storage support. You
 - Sets up its own folders and editor on first run.
 
 ## Building
-##V0.2
+# V0.2
 1. Download [Lua 5.5.1](https://www.lua.org/ftp/), extract it into the main PicoOS folder and rename it to `lua`.
 2. Open the folder in VSCode and download the Pico SDK extension and the serial monitor extension.
 3. Set the working directory to the main `PicoOS` folder.
@@ -28,7 +28,7 @@ V0.1 is not ready for the Pico yet, as it still needs flash storage support. You
 5. Compile and move the PicoOS.uf2 file to the Pico.
 6. Use the serial Monitor for USB modem in VSCode to use the OS.
 
-## V0.1
+# V0.1
 1. Download [Lua 5.5.1](https://www.lua.org/ftp/), extract it into the main PicoOS folder and rename it to `lua`.
 2. Open the folder in CLion, or any IDE that supports CMake.
 3. Set the working directory to the main `PicoOS` folder.
