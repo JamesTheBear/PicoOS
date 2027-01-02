@@ -6,7 +6,11 @@ This is a personal learning project and my first public repository so I hope peo
 
 I designed and built PicoOS as a way to learn C++ and use some existing Lua knowledge. I used an AI (Claude) as a troubleshooting guide. It checked my code and helped with some of the trickier parts. The design decisions are mine, and I wrote almost all of the code myself.
 
-NOTICE: V0.1 is not ready for the Pico yet, as it still needs flash storage support. You can run this on Windows and MacOS.
+NOTICE: 
+
+V0.2 runs on the Pico and provides a simple command line interface and Lua. File management and LEdit are only available on V0.1.
+
+V0.1 is not ready for the Pico yet, as it still needs flash storage support. You can run this on Windows and MacOS.
 
 ## Features
 
@@ -16,11 +20,20 @@ NOTICE: V0.1 is not ready for the Pico yet, as it still needs flash storage supp
 - Sets up its own folders and editor on first run.
 
 ## Building
+##V0.2
+1. Download [Lua 5.5.1](https://www.lua.org/ftp/), extract it into the main PicoOS folder and rename it to `lua`.
+2. Open the folder in VSCode and download the Pico SDK extension and the serial monitor extension.
+3. Set the working directory to the main `PicoOS` folder.
+4. Copy main.cpp, CMakeLists.txt and pico_sdk_import.cmake to the main `PicoOS` folder.
+5. Compile and move the PicoOS.uf2 file to the Pico.
+6. Use the serial Monitor for USB modem in VSCode to use the OS.
 
+## V0.1
 1. Download [Lua 5.5.1](https://www.lua.org/ftp/), extract it into the main PicoOS folder and rename it to `lua`.
 2. Open the folder in CLion, or any IDE that supports CMake.
 3. Set the working directory to the main `PicoOS` folder.
-4. Build and run, then type `help`.
+4. Copy main.cpp and CMakeLists.txt to the main `PicoOS` folder.
+6. Build and run, then type `help`.
 
 ## Folder structure
 
